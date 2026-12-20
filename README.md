@@ -2,7 +2,7 @@
 
 ## About This Project
 
-This project was created as part of my Frontend Development Internship task. The main goal of this task was to design and develop a responsive navigation bar that works smoothly across desktop, tablet, and mobile screen sizes.
+This project was created as part of my Frontend Development. The main goal of this task was to design and develop a responsive navigation bar that works smoothly across desktop, tablet, and mobile screen sizes.
 
 I built the project using HTML, CSS, and JavaScript, with a focus on responsive design, clean layout, user interaction, and a simple modern interface.
 
@@ -77,15 +77,8 @@ While completing this task, I practiced:
 * Creating smooth and interactive user interfaces
 * Testing layouts on different screen sizes
 
-## Internship Task
-Task:            Responsive Navbar
-Type:            Frontend Development
-Technologies:    HTML, CSS, JavaScript
-
-This project helped me improve my practical frontend development skills and understand how responsive navigation works across different devices.
-
 ## Author
 Mehwish Razaque 
-Frontend Development Intern
+Frontend Development 
 
 Mehwish Studio
