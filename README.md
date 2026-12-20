@@ -1,4 +1,4 @@
-# Responsive Navbar - Frontend Development Task
+# Responsive Navbar - Frontend Development 
 
 ## About This Project
 
